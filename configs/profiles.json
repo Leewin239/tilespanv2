@@ -1,0 +1,117 @@
+[
+  {
+    "geometry": {
+      "tokens": 4096,
+      "tp": 2,
+      "hidden": 1024,
+      "ffn": 3072,
+      "layers": 28,
+      "heads": 16,
+      "groups": 8,
+      "dim": 128,
+      "qk": true,
+      "eps": 1e-06
+    },
+    "ag_grid": 116,
+    "source": "grid_q06_screen.log",
+    "choice": "join",
+    "candidate": "join",
+    "reference": "qkv",
+    "train_pct": 1.0686879969587115,
+    "holdout_pct": 1.4815000098820363,
+    "wins": 8,
+    "n": 8
+  },
+  {
+    "geometry": {
+      "tokens": 4096,
+      "tp": 2,
+      "hidden": 4096,
+      "ffn": 14336,
+      "layers": 32,
+      "heads": 32,
+      "groups": 8,
+      "dim": 128,
+      "qk": false,
+      "eps": 1e-05
+    },
+    "ag_grid": 132,
+    "source": "try2_llama3_screen.log",
+    "choice": "joinproj",
+    "candidate": "joinproj",
+    "reference": "qproj",
+    "train_pct": 1.4811958261546632,
+    "holdout_pct": 1.369279984638172,
+    "wins": 8,
+    "n": 8
+  },
+  {
+    "geometry": {
+      "tokens": 4096,
+      "tp": 2,
+      "hidden": 2560,
+      "ffn": 9728,
+      "layers": 36,
+      "heads": 32,
+      "groups": 8,
+      "dim": 128,
+      "qk": true,
+      "eps": 1e-06
+    },
+    "ag_grid": 132,
+    "source": "try2_q4_screen.log",
+    "choice": "joinproj",
+    "candidate": "joinproj",
+    "reference": "qproj",
+    "train_pct": 1.076552183104873,
+    "holdout_pct": 1.0409173911247072,
+    "wins": 8,
+    "n": 8
+  },
+  {
+    "geometry": {
+      "tokens": 4096,
+      "tp": 2,
+      "hidden": 2048,
+      "ffn": 6144,
+      "layers": 28,
+      "heads": 16,
+      "groups": 8,
+      "dim": 128,
+      "qk": true,
+      "eps": 1e-06
+    },
+    "ag_grid": 132,
+    "source": "try2_qwen17_screen.log",
+    "choice": "join",
+    "candidate": "join",
+    "reference": "qkv",
+    "train_pct": 1.2107050418782905,
+    "holdout_pct": 1.0758740237346798,
+    "wins": 7,
+    "n": 8
+  },
+  {
+    "geometry": {
+      "tokens": 4096,
+      "tp": 2,
+      "hidden": 4096,
+      "ffn": 12288,
+      "layers": 36,
+      "heads": 32,
+      "groups": 8,
+      "dim": 128,
+      "qk": true,
+      "eps": 1e-06
+    },
+    "ag_grid": 132,
+    "source": "try2_qwen_screen.log",
+    "choice": "joinproj",
+    "candidate": "joinproj",
+    "reference": "qproj",
+    "train_pct": 1.3953054674520626,
+    "holdout_pct": 1.5830377914949734,
+    "wins": 8,
+    "n": 8
+  }
+]

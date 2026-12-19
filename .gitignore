@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.so
+*.o
+.venv/
+.env
+env.local
+logs/
+checkpoints/
+*.safetensors
+*.pt
+*.bin
+*.tar*
+*.zip
+.DS_Store

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "baseline": "unmodified_upstream_defaults",
+  "upstream_root": "../tilescale",
+  "plans": {},
+  "programs": {},
+  "name": "native_111_graph",
+  "retained_values": [
+    "gathered_input",
+    "gate_up",
+    "activation"
+  ],
+  "lifecycle": {
+    "native_fc1": true,
+    "native_fc2": true,
+    "delivery": "reference",
+    "backward": "packed"
+  },
+  "forward_graph": true,
+  "overlap_backward": false,
+  "overlap_gradient_gather": false,
+  "fuse_residual_norm": true,
+  "alias_outputs": [
+    "ar"
+  ]
+}
